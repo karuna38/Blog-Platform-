@@ -1,0 +1,21 @@
+# Node
+node_modules/
+*.log
+
+# Env
+*.env
+backend/.env
+
+# Prisma
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
+
+# Build caches
+.nyc_output
+coverage
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
